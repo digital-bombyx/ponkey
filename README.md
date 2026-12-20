@@ -2,7 +2,11 @@
   <img src="assets/ponkey.png" alt="ponkey" width="180">
 </p>
 
+<div align="center">
+  
 # ponkey 🔑
+
+</div>
 
 Выгрузка и расшифровка `config.bin` роутера **ZTE RT-GM-5 / ZXHN F680 V6.0** (Ростелеком, GPON) одной командой: логин в веб-интерфейс → экспорт конфига → расшифровка → готовый список **PPPoE** и учёток веб-интерфейса (включая скрытый `superadmin`).
 
