@@ -1,0 +1,12 @@
+# секреты и выгрузки — НИКОГДА в репозиторий
+.env
+out/
+*.bin
+*.xml
+credentials.txt
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
